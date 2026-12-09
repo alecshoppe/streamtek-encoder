@@ -145,9 +145,10 @@ public class StatusBar extends Main {
 			}
 		});
 
-		lblBy = new JLabel("Shutter Encoder " + language.getProperty("lblCrParPaul")); //StreamTek: créditos do original; o clique abre o Sobre
-		lblBy.setFont(new Font(mainFont, Font.PLAIN, 12));
-		lblBy.setForeground(Color.WHITE);
+		//StreamTek: aviso curto da GPL; o clique abre o Sobre, com os créditos do original e a licença
+		lblBy = new JLabel(language.getProperty("lblBasedOnShort", "Based on Shutter Encoder (GPL)"));
+		lblBy.setFont(new Font(mainFont, Font.PLAIN, 10));
+		lblBy.setForeground(new Color(138, 144, 154));
 		lblBy.setBounds(6, 4, lblBy.getPreferredSize().width, 15);
 		statusBar.add(lblBy);
 
