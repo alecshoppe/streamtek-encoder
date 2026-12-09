@@ -88,7 +88,6 @@ public class SplashRenderer extends JWindow {
 	    bufferGraphics.setFont(font);
 	    FontMetrics fm = bufferGraphics.getFontMetrics();
 	    String versionText = "v" + Main.streamtekVersion; //StreamTek: versão do fork
-	    String years = "Shutter Encoder © Paul Pacifico"; //StreamTek: crédito do original
 	    int xVersion = getWidth() - fm.stringWidth(versionText) - 15;
 	    int yVersion = getHeight() - 15;
 
@@ -96,7 +95,6 @@ public class SplashRenderer extends JWindow {
 	    bufferGraphics.setComposite(AlphaComposite.getInstance(AlphaComposite.SRC_OVER, textAlpha));
 	    bufferGraphics.setColor(Utils.c225);
 	    bufferGraphics.drawString(versionText, xVersion, yVersion);
-	    bufferGraphics.drawString(years, 15, yVersion);
 
 	    // Reset Composite for Progress Bar
 	    bufferGraphics.setComposite(AlphaComposite.getInstance(AlphaComposite.SRC_OVER, 1.0f));
