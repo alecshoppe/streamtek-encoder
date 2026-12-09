@@ -103,7 +103,7 @@ public class Main {
 	 * Initialisation
 	 */
 	public static String actualVersion = "20.5"; //StreamTek: versão do Shutter Encoder em que este fork se baseia
-	public static String streamtekVersion = "1.0.1"; //StreamTek: versão do StreamTek Encoder (o build lê daqui)
+	public static String streamtekVersion = "1.0.2"; //StreamTek: versão do StreamTek Encoder (o build lê daqui)
 	public static String getLanguage = "";
 	public static String arch = "x86_64";
 	public static long availableMemory;
