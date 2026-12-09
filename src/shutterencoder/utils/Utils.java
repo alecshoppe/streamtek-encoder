@@ -115,10 +115,10 @@ import shutterencoder.ui.videoplayer.VideoPlayerUtils;
 public class Utils extends Main {
 	
 	public static String pathToLanguages;
-	public static Color themeColor = new Color(102, 158, 204);
+	public static Color themeColor = new Color(5, 114, 252); //StreamTek: azul do StreamTek Studio (pal::accent)
 	public static Color darkenColor = new Color(52, 108, 154);
 	public static Color highlightColor = new Color(129, 198, 253);
-	public static Color c15 = new Color(15,17,20);
+	public static Color c15 = new Color(15,17,21); //StreamTek: tons do estúdio (c30 ~ painel, c42 ~ borda)
 	public static Color c20 = new Color(c15.getRed() + 5,c15.getGreen() + 5,c15.getBlue() + 5);
 	public static Color c25 = new Color(c20.getRed() + 5,c20.getGreen() + 5,c20.getBlue() + 5);
 	public static Color c30 = new Color(c25.getRed() + 5,c25.getGreen() + 5,c25.getBlue() + 5);
@@ -129,7 +129,7 @@ public class Utils extends Main {
 	public static Color c120 = new Color(120,120,120);
 	public static Color c225 = new Color(225,225,225);
 	public static Color red = new Color(230,75,60);
-	public static Color background = new Color(c15.getRed() + 17,c15.getGreen() + 16,c15.getBlue() + 17);
+	public static Color background = new Color(22, 24, 28); //StreamTek: fundo do estúdio (pal::bg)
 	public static boolean breakSleepMode = true;
 	public final static String username = "info@shutterencoder.com";
 	public final static String password = "";

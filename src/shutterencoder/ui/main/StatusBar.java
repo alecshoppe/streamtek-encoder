@@ -59,10 +59,10 @@ public class StatusBar extends Main {
 
 		statusBar = new JPanel();
 		statusBar.setName("statusBar");
-		statusBar.setBackground(new Color(35, 35, 40));
+		statusBar.setBackground(new Color(26, 28, 33));
 		statusBar.setOpaque(true);
 		statusBar.setLayout(null);
-		statusBar.setBorder(new MatteBorder(1, 0, 0, 0, new Color(45, 45, 45)));
+		statusBar.setBorder(new MatteBorder(1, 0, 0, 0, new Color(42, 46, 54)));
 		statusBar.setBounds(0, frame.getHeight() - 23, extendedWidth, 22);
 
 		statusBar.addMouseListener(new MouseListener() {

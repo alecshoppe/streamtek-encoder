@@ -87,7 +87,7 @@ public class ChooseFiles extends Main {
 		grpChooseFiles = new CollapsiblePanel(language.getProperty("grpChooseFiles"), false);
 		grpChooseFiles.setLayout(null);
 		grpChooseFiles.setOpaque(false);
-		grpChooseFiles.setBounds(10, 30, 312, frame.getHeight() - 423);
+		grpChooseFiles.setBounds(10, 30, 312, frame.getHeight() - 447); //StreamTek: -24 dos atalhos
 		grpChooseFiles.setBackground(Utils.c30);
 		frame.getContentPane().add(grpChooseFiles);
 
@@ -275,7 +275,7 @@ public class ChooseFiles extends Main {
 
 		scrollBar = new JScrollPane();
 		scrollBar.getViewport().add(fileList);
-		scrollBar.setBounds(10, 44 + sortName.getHeight(), 292, frame.getHeight() - 495);
+		scrollBar.setBounds(10, 44 + sortName.getHeight(), 292, frame.getHeight() - 519);
 		scrollBar.setOpaque(false);
 		scrollBar.getViewport().setOpaque(false);
 		grpChooseFiles.add(scrollBar);

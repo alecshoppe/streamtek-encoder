@@ -69,7 +69,7 @@ public class FileInformation extends Main {
 		
 		labelFileInfo = new JLabel(language.getProperty("noFileInList"));
 		labelFileInfo.setHorizontalAlignment(SwingConstants.CENTER);
-		labelFileInfo.setForeground(Color.DARK_GRAY);
+		labelFileInfo.setForeground(new Color(138, 144, 154)); //StreamTek: cor apagada do estúdio (o cinza escuro quase sumia)
 		labelFileInfo.setFont(new Font("SansSerif", Font.BOLD, 17));
 		labelFileInfo.setVisible(true);
 		labelFileInfo.setBounds(0, (grpFileInformation.getHeight() - labelFileInfo.getPreferredSize().height) / 2, grpFileInformation.getWidth(), labelFileInfo.getPreferredSize().height);

@@ -135,7 +135,7 @@ public class VideoWeb {
 	        Area shape2 = new Area(new AntiAliasedRoundRectangle(0, frame.getHeight() - 15, frame.getWidth(), 15, 15, 15));
 	        shape1.add(shape2);
 			frame.setShape(shape1);
-			frame.getRootPane().setBorder(BorderFactory.createMatteBorder(0, 1, 1, 1, new Color(45,45,45)));
+			frame.getRootPane().setBorder(BorderFactory.createMatteBorder(0, 1, 1, 1, new Color(42, 46, 54)));
 			
 			if (System.getProperty("os.name").contains("Mac") == false)
 				frame.setIconImage(new ImageIcon((getClass().getClassLoader().getResource("resources/icon.png"))).getImage());
@@ -307,7 +307,7 @@ public class VideoWeb {
 		topImage = new JLabel();
 		topImage.setBackground(Utils.c42);
 		topImage.setOpaque(true);
-		topImage.setBorder(new MatteBorder(1, 0, 1, 0, new Color(45,45,45)));	
+		topImage.setBorder(new MatteBorder(1, 0, 1, 0, new Color(42, 46, 54)));	
 		topImage.setBounds(title.getBounds());
 		
 		topPanel.add(topImage);

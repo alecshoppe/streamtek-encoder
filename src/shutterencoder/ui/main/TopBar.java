@@ -55,6 +55,8 @@ import shutterencoder.utils.Utils;
 
 public class TopBar extends Main{
 
+	public static JLabel lblLogo; //StreamTek
+
 	public static void topBar() {
 
 		topPanel = new JPanel();
@@ -147,11 +149,8 @@ public class TopBar extends Main{
 
 			@Override
 			public void mouseEntered(MouseEvent e) {
-				quit.setIcon(new FlatSVGIcon("resources/quit.svg", 15, 15).setColorFilter(new FlatSVGIcon.ColorFilter(color -> {
-				    float[] hsb = Color.RGBtoHSB(color.getRed(), color.getGreen(), color.getBlue(), null);
-				    float newBrightness = Math.min(1.0f, hsb[2] * 1.1f); 				    
-				    return Color.getHSBColor(hsb[0], hsb[1], newBrightness);
-				})));
+				//StreamTek: o fechar fica vermelho com o mouse em cima, como no estúdio
+				quit.setIcon(new FlatSVGIcon("resources/quit.svg", 15, 15).setColorFilter(new FlatSVGIcon.ColorFilter(color -> new Color(232, 17, 35))));
 			}
 
 			@Override
@@ -374,6 +373,11 @@ public class TopBar extends Main{
 
 		});
 
+		//StreamTek: símbolo da StreamTek antes do nome (UIController.setTitleLocation põe ao lado do título)
+		lblLogo = new JLabel(new javax.swing.ImageIcon(new javax.swing.ImageIcon(TopBar.class.getClassLoader().getResource("resources/icon.png")).getImage().getScaledInstance(18, 18, java.awt.Image.SCALE_SMOOTH)));
+		lblLogo.setSize(18, 18);
+		topPanel.add(lblLogo);
+
 		lblShutterEncoder = new JLabel(language.getProperty("panelShutter"));
 		lblShutterEncoder.setFont(new Font(Main.magnetoFont, Font.BOLD, 16)); //StreamTek: sem a Magneto
 		topPanel.add(lblShutterEncoder);
@@ -413,9 +417,9 @@ public class TopBar extends Main{
 		});
 
 		topImage = new JLabel();
-		topImage.setBackground(new Color(35, 35, 40));
+		topImage.setBackground(new Color(26, 28, 33));
 		topImage.setOpaque(true);
-		topImage.setBorder(new MatteBorder(1, 0, 1, 0, new Color(45, 45, 45)));
+		topImage.setBorder(new MatteBorder(1, 0, 1, 0, new Color(42, 46, 54)));
 		topImage.setBounds(0, 0, topPanel.getWidth(), 24);
 
 		topPanel.add(topImage);

@@ -1869,6 +1869,25 @@ public class VideoPlayerUI {
 		        && Main.caseDisplay.isSelected() == false))
 		        {
 		            g2.fillRect(0, 0, w, h);
+
+		            //StreamTek: sem arquivo (ou nenhum escolhido), diz o que fazer
+		            String hint = null;
+		            if (Main.list.getSize() == 0)
+		            	hint = Main.language.getProperty("playerHintEmpty", "Drag files here or click Browse...");
+		            else if (VideoPlayerCore.frameVideo == null && Main.fileList.getSelectedIndices().length == 0)
+		            	hint = Main.language.getProperty("playerHintSelect", "Click a file in the list to preview it");
+		            //StreamTek: o painel Informações diz o mesmo (antes dizia "nenhum arquivo" com a lista cheia)
+		            String info = Main.list.getSize() == 0 ? Main.language.getProperty("noFileInList") : Main.language.getProperty("infoHintSelect", "Select a file");
+		            if (Main.labelFileInfo != null && info != null && info.equals(Main.labelFileInfo.getText()) == false)
+		            	Main.labelFileInfo.setText(info);
+		            if (hint != null)
+		            {
+		            	g2.setColor(new Color(138, 144, 154));
+		            	g2.setFont(new Font(Main.mainFont, Font.PLAIN, 14));
+		            	java.awt.FontMetrics fm = g2.getFontMetrics();
+		            	g2.drawString(hint, (w - fm.stringWidth(hint)) / 2, h / 2 + fm.getAscent() / 2);
+		            	g2.setColor(Color.BLACK);
+		            }
 		        }
 		        else
 		        {		

@@ -624,8 +624,8 @@ public class UIController extends Main {
 		
 		setButtonsLocation();
 
-		grpChooseFiles.setSize(grpChooseFiles.getWidth(), frame.getHeight() - 423);
-		fileList.setSize(292, frame.getHeight() - 495);
+		grpChooseFiles.setSize(grpChooseFiles.getWidth(), frame.getHeight() - 447); //StreamTek: -24 dos atalhos
+		fileList.setSize(292, frame.getHeight() - 519);
 		addToList.setSize(fileList.getSize());
 		scrollBar.setSize(292, fileList.getHeight());
 		grpChooseFunction.setLocation(grpChooseFunction.getX(), grpChooseFiles.getY() + grpChooseFiles.getHeight() + 4);
@@ -733,6 +733,10 @@ public class UIController extends Main {
 		{
 			lblShutterEncoder.setBounds((frame.getWidth() - lblShutterEncoder.getPreferredSize().width) / 2 - 28, 1, lblShutterEncoder.getPreferredSize().width + 10, 24);
 		}
+
+		//StreamTek: símbolo logo antes do nome
+		if (TopBar.lblLogo != null)
+			TopBar.lblLogo.setLocation(lblShutterEncoder.getX() - 24, 3);
 	}
 	
 	public static void setButtonsLocation() {

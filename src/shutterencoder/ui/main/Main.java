@@ -864,7 +864,7 @@ public class Main {
 		frame.setMinimumSize(new Dimension(332, 650));
 		frame.setResizable(false);
 		frame.setUndecorated(true);
-		frame.getRootPane().setBorder(BorderFactory.createMatteBorder(0, 1, 1, 1, new Color(45, 45, 45)));
+		frame.getRootPane().setBorder(BorderFactory.createMatteBorder(0, 1, 1, 1, new Color(42, 46, 54)));
 		Area shape1 = new Area(new AntiAliasedRoundRectangle(0, 0, frame.getWidth(), frame.getHeight(), 15, 15));
 		Area shape2 = new Area(new AntiAliasedRoundRectangle(0, frame.getHeight() - 15, frame.getWidth(), 15, 15, 15));
 		shape1.add(shape2);

@@ -167,6 +167,7 @@ public class Settings {
 		btnExclude.setName("btnExclude");
 		txtExclude.setName("txtExclude");
 		btnHidePath.setName("btnHidePath");
+		btnHidePath.setSelected(true); //StreamTek: lista mostra só o nome do arquivo (caminho inteiro na dica)
 		btnLoadPreset.setName("btnLoadPreset");
 		comboLoadPreset.setName("comboLoadPreset");
 		btnPreviewOutput.setName("btnPreviewOutput");
@@ -215,7 +216,7 @@ public class Settings {
         Area shape2 = new Area(new AntiAliasedRoundRectangle(0, frame.getHeight() - 15, frame.getWidth(), 15, 15, 15));
         shape1.add(shape2);
 		frame.setShape(shape1);
-		frame.getRootPane().setBorder(BorderFactory.createMatteBorder(0, 1, 1, 1, new Color(45,45,45)));
+		frame.getRootPane().setBorder(BorderFactory.createMatteBorder(0, 1, 1, 1, new Color(42, 46, 54)));
 		
 		if (System.getProperty("os.name").contains("Mac") == false)
 			frame.setIconImage(new ImageIcon((getClass().getClassLoader().getResource("resources/icon.png"))).getImage());
@@ -708,7 +709,7 @@ public class Settings {
 			@Override
 			public void mouseClicked(MouseEvent e)
 			{
-				Utils.themeColor = JColorChooser.showDialog(frame, Main.language.getProperty("chooseColor"), new Color(102, 158, 204));
+				Utils.themeColor = JColorChooser.showDialog(frame, Main.language.getProperty("chooseColor"), new Color(5, 114, 252)); //StreamTek: azul do estúdio
 					
 				if (Utils.themeColor != null)
 				{
@@ -1391,7 +1392,7 @@ public class Settings {
 		topImage = new JLabel();
 		topImage.setBackground(Utils.c42);
 		topImage.setOpaque(true);
-		topImage.setBorder(new MatteBorder(1, 0, 1, 0, new Color(45,45,45)));
+		topImage.setBorder(new MatteBorder(1, 0, 1, 0, new Color(42, 46, 54)));
 		topImage.setBounds(title.getBounds());
 		
 		topPanel.add(topImage);

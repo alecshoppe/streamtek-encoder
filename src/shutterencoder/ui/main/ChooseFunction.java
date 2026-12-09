@@ -110,7 +110,7 @@ public class ChooseFunction extends Main {
 		grpChooseFunction = new CollapsiblePanel(language.getProperty("grpChooseFunction"), false);
 		grpChooseFunction.setLayout(null);
 		grpChooseFunction.setOpaque(false);
-		grpChooseFunction.setBounds(10, grpChooseFiles.getY() + grpChooseFiles.getHeight() + 4, 312, 78);
+		grpChooseFunction.setBounds(10, grpChooseFiles.getY() + grpChooseFiles.getHeight() + 4, 312, 102); //StreamTek: +24 da linha de atalhos
 		grpChooseFunction.setBackground(Utils.c30);
 		frame.getContentPane().add(grpChooseFunction);
 
@@ -893,7 +893,29 @@ public class ChooseFunction extends Main {
 		comboFonctions.setBounds(8, 19, 168, 22);
 		comboFonctions.getModel().setSelectedItem("");
 		comboFonctions.setRenderer(new ComboBoxRenderer());
+		comboFonctions.putClientProperty("JTextField.placeholderText", language.getProperty("chooseFunctionHint", "Choose what to do...")); //StreamTek
 		grpChooseFunction.add(comboFonctions);
+
+		//StreamTek: atalhos das tarefas mais comuns; só escolhem a função na caixa (o resto segue igual)
+		String[][] shortcuts = {
+			{ language.getProperty("shortcutMP4", "MP4"), language.getProperty("shortcutMP4Tip", "Convert to MP4 (H.264)"), "H.264" },
+			{ language.getProperty("shortcutCompress", "Compress"), language.getProperty("shortcutCompressTip", "Smaller file with H.265"), "H.265" },
+			{ language.getProperty("shortcutAudio", "Audio only"), language.getProperty("shortcutAudioTip", "Extract the audio as MP3"), "MP3" },
+			{ language.getProperty("shortcutCut", "Cut"), language.getProperty("functionCut"), language.getProperty("functionCut") } };
+		for (int i = 0; i < shortcuts.length; i++)
+		{
+			final String function = shortcuts[i][2];
+			JButton shortcut = new JButton(shortcuts[i][0]);
+			shortcut.setToolTipText(shortcuts[i][1]);
+			shortcut.setFont(new Font(mainFont, Font.PLAIN, 11));
+			shortcut.setMargin(new Insets(0, 0, 0, 0));
+			shortcut.setBounds(8 + i * 75, 72, 71, 21);
+			shortcut.addActionListener(e -> {
+				if (comboFonctions.isEnabled())
+					comboFonctions.setSelectedItem(function);
+			});
+			grpChooseFunction.add(shortcut);
+		}
 		
 		comboFonctions.addActionListener(new ActionListener() {
 

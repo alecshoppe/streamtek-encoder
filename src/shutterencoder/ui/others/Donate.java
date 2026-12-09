@@ -88,7 +88,7 @@ public class Donate {
 		frame.setSize(300, 530);
 		frame.setResizable(false);
 		frame.setUndecorated(true);
-		frame.getRootPane().setBorder(BorderFactory.createMatteBorder(0, 1, 1, 1, new Color(45,45,45)));
+		frame.getRootPane().setBorder(BorderFactory.createMatteBorder(0, 1, 1, 1, new Color(42, 46, 54)));
 		Area shape1 = new Area(new AntiAliasedRoundRectangle(0, 0, frame.getWidth(), frame.getHeight(), 15, 15));
 	    Area shape2 = new Area(new AntiAliasedRoundRectangle(0, frame.getHeight() - 15, frame.getWidth(), 15, 15, 15));
 	    shape1.add(shape2);
@@ -167,7 +167,7 @@ public class Donate {
 		JLabel topImage = new JLabel();
 		topImage.setBackground(Utils.c42);
 		topImage.setOpaque(true);
-		topImage.setBorder(new MatteBorder(1, 0, 1, 0, new Color(45,45,45)));
+		topImage.setBorder(new MatteBorder(1, 0, 1, 0, new Color(42, 46, 54)));
 		topImage.setBounds(0, 0, topPanel.getWidth(), 26);
 		topPanel.add(topImage);
 
@@ -314,7 +314,7 @@ public class Donate {
 
 		JLabel divider = new JLabel();
 		divider.setOpaque(true);
-		divider.setBackground(new Color(45, 45, 45));
+		divider.setBackground(new Color(42, 46, 54));
 		divider.setBounds(20, line2.getY() + line2.getHeight() + 14, frame.getWidth() - 40, 1);
 		frame.getContentPane().add(divider);
 
